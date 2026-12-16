@@ -1,0 +1,17 @@
+[project]
+name = "ride-booking-styem"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "sakshamchauhan03-sys", email = "saksham.chauhan.03@gmail.com" }
+]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+ride-booking-styem = "ride_booking_styem:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
