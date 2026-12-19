@@ -44,45 +44,6 @@ TECH STACK
 
 
 
-------------------------------------------------------------------------
-
-PROJECT STRUCTURE
-
-------------------------------------------------------------------------
-
-ride-booking-system/
-
-  client/                 - Frontend (Web/Mobile)
-
-    src/
-
-      components/         - Reusable UI components
-
-      pages/              - Booking, Tracking, Profile pages
-
-      services/           - API & Socket clients
-
-    package.json
-
-  server/                 - Backend API & WebSocket server
-
-    src/
-
-      controllers/        - Route handlers
-
-      models/             - Database schemas
-
-      routes/             - REST API endpoints
-
-      sockets/            - Real-time location & matching logic
-
-    .env.example
-
-    package.json
-
-  docs/                   - Project documentation
-
-  README.md
 
 
 
